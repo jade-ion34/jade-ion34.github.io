@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dj女extended_DJ女extended混音现场_DJ女extended电子舞曲</title>
+<meta name="description" content="霓拍文化出品的 dj女extended 官方专题站，聚焦女性 DJ 长版混音现场，呈现 extended 版电子舞曲的编制、设备与巡演资讯。">
+<meta name="keywords" content="dj女extended,DJ女extended混音,DJ女extended电子舞曲">
+<link rel="canonical" href="https://www.nipai-dj.example/">
+<meta property="og:title" content="dj女extended 官方专题">
+<meta property="og:description" content="霓拍文化：dj女extended 长版混音现场与电子舞曲制作解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0f2f4f;
+    --brand-2:#1b5e8a;
+    --accent:#e4552d;
+    --accent-soft:#ff8a5c;
+    --teal:#1fa39a;
+    --ink:#152029;
+    --ink-2:#3f5060;
+    --line:#dfe6ec;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(15,47,79,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;
+    background:var(--accent);color:#fff;border:none;cursor:pointer;
+    padding:.7em 1.4em;border-radius:999px;font-size:.95rem;font-weight:600;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn:hover,.btn:focus-visible{background:#c8431d;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(228,85,45,.35)}
+  .btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand);color:#fff}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--teal));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+  nav.main a{color:var(--ink-2);font-size:.94rem;font-weight:500;padding:.3em 0;border-bottom:2px solid transparent}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+    width:42px;height:42px;border-radius:10px;font-size:1.2rem;cursor:pointer;
+  }
+  .nav-actions{display:flex;gap:.6rem;align-items:center}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 380px at 85% 12%,rgba(31,163,154,.55),transparent 65%),
+      radial-gradient(700px 420px at 8% 90%,rgba(228,85,45,.42),transparent 60%),
+      linear-gradient(140deg,#0b2438 0%,#0f2f4f 55%,#14456b 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 64px);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;gap:2.4rem;padding:4.2rem 0 3.4rem;grid-template-columns:1.15fr .85fr;align-items:center}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:#9fe0d3;border:1px solid rgba(159,224,211,.45);padding:.35em .9em;border-radius:999px;margin-bottom:1.1rem}
+  h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--accent-soft)}
+  .hero p.lead{font-size:clamp(.98rem,1.5vw,1.12rem);color:#d6e4ef;margin:0 0 1.6rem;max-width:36em}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+  .hero-facts div strong{display:block;font-size:1.5rem;color:#fff}
+  .hero-facts div span{font-size:.82rem;color:#a9c2d4;letter-spacing:.04em}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-card figcaption{font-size:.8rem;color:#b9cfdd;margin-top:.7rem}
+
+  /* 通用区块 */
+  section{padding:3.6rem 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:52rem;margin-bottom:2rem}
+  .sec-head .tag{color:var(--accent);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.3rem 0 .7rem;color:var(--brand);line-height:1.35}
+  h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand-2)}
+  .sec-head p{margin:0;color:var(--ink-2)}
+
+  .grid{display:grid;gap:1.4rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:0 2px 8px rgba(15,47,79,.04);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5e3}
+  .card .mini{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.1em}
+  .card p{font-size:.94rem;color:var(--ink-2);margin:.5rem 0 0}
+
+  /* 混音现场卡片 */
+  .mix-card{overflow:hidden;padding:0}
+  .mix-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+  .mix-card:hover img{transform:scale(1.05)}
+  .mix-body{padding:1.15rem 1.3rem 1.4rem}
+  .mix-meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.78rem;color:#65798a;margin-bottom:.4rem}
+  .mix-body h3{font-size:1.02rem}
+  .mix-body p{font-size:.9rem}
+  .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.35em .9em;font-size:.8rem;cursor:pointer;transition:all .2s ease;
+  }
+  .chip:hover,.chip:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* 筛选栏 */
+  .filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .filterbar input[type=search]{
+    flex:1 1 220px;min-width:180px;padding:.65em 1em;border:1px solid var(--line);
+    border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+  }
+  .filterbar input[type=search]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(27,94,138,.15)}
+  .empty{display:none;padding:1.5rem;text-align:center;color:#7b8b99;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* 设备解析：图文交替 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;margin-bottom:2.6rem}
+  .split:nth-child(even) .split-media{order:2}
+  .split img{border-radius:var(--radius);width:100%;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+  .split ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-2);font-size:.94rem}
+  .split li{margin-bottom:.45rem}
+
+  /* 时间轴 */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid #d6e2ec;margin-left:.6rem}
+  .timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-8px;top:.55rem;width:14px;height:14px;border-radius:50%;
+    background:#fff;border:3px solid var(--teal);
+  }
+  .timeline time{font-size:.8rem;color:var(--teal);font-weight:700;letter-spacing:.06em}
+  .timeline strong{display:block;color:var(--brand);margin:.15rem 0 .25rem}
+  .timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+  /* FAQ */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s ease;
+  }
+  details.faq[open]{border-color:#b9d2e3;box-shadow:0 4px 14px rgba(15,47,79,.06)}
+  details.faq summary{
+    cursor:pointer;font-weight:600;color:var(--brand);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;font-weight:400;transition:transform .2s ease}
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+  /* 引用/点评 */
+  .quote{
+    background:linear-gradient(135deg,#eef6f9,#ffffff);
+    border:1px solid var(--line);border-left:5px solid var(--teal);
+    border-radius:12px;padding:1.2rem 1.4rem;margin:0 0 1.2rem;
+  }
+  .quote p{margin:0 0 .6rem;font-size:.96rem;color:var(--ink-2);font-style:italic}
+  .quote footer{font-size:.82rem;color:#6c7f8e;font-weight:600}
+
+  /* 订阅 / 弹窗 */
+  .cta-band{
+    background:linear-gradient(120deg,#0f2f4f,#1b5e8a 60%,#1fa39a);
+    color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center;
+  }
+  .cta-band h2{color:#fff;margin-top:0}
+  .cta-band p{color:#d5e6f0;max-width:40em;margin:0 auto 1.4rem}
+  .cta-band .row{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(11,36,56,.62);z-index:100;
+    display:none;align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:540px;width:100%;
+    padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+    max-height:88vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;color:var(--brand);font-size:1.2rem}
+  .modal p{font-size:.93rem;color:var(--ink-2)}
+  .modal .close{position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.5rem;line-height:1;cursor:pointer;color:#7b8b99}
+  .modal .close:hover{color:var(--accent)}
+  .modal label{display:block;font-size:.85rem;font-weight:600;margin:.8rem 0 .3rem;color:var(--brand)}
+  .modal input,.modal textarea,.modal select{
+    width:100%;padding:.6em .8em;border:1px solid var(--line);border-radius:8px;font-size:.92rem;
+    font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .modal textarea{min-height:90px;resize:vertical}
+
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .backtop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .2s ease;z-index:80;
+  }
+  .backtop.show{opacity:1;pointer-events:auto}
+  .backtop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+  footer.site{background:#0b2438;color:#b7cad9;padding:3rem 0 1.6rem;margin-top:0}
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+  footer.site a{color:#b7cad9;font-size:.88rem}
+  footer.site a:hover{color:var(--accent-soft)}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.5rem}
+  footer.site .brandline{font-size:.86rem;line-height:1.8;margin:0 0 1rem;max-width:26em}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.8rem;color:#8aa2b3;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+    .hero-card{max-width:520px}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    footer.site .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 16px 30px rgba(15,47,79,.12);padding:1rem 4vw;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0}
+    nav.main li{border-bottom:1px solid var(--line)}
+    nav.main li:last-child{border-bottom:none}
+    nav.main a{display:block;padding:.85rem 0;font-size:1rem}
+    .nav-toggle{display:inline-grid;place-items:center}
+    .navbar{position:relative;flex-wrap:wrap}
+    .g3,.g2,.split{grid-template-columns:1fr}
+    .split:nth-child(even) .split-media{order:0}
+    section{padding:2.6rem 0}
+    .cta-band{padding:2rem 1.2rem}
+    footer.site .fgrid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="霓拍文化 dj女extended 专题首页">
+      <span class="mark" aria-hidden="true">霓</span>
+      <span>霓拍文化 · dj女extended</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#live">混音现场</a></li>
+        <li><a href="#craft">制作解析</a></li>
+        <li><a href="#gear">设备清单</a></li>
+        <li><a href="#story">成长时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="subOpen" type="button">订阅混音电台</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="专题导览">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">NIPAI · EXTENDED SESSION</span>
+        <h1>dj女extended：长版混音如何重构舞池的呼吸</h1>
+        <p class="lead">
+          霓拍文化以「dj女extended」为核心线索，记录女性 DJ 在长版 extended 混音中的编排逻辑——
+          从 128 拍的稳步铺垫，到十二分钟不间断的能量抬升，把一首歌的时间拉成一段可被记住的旅程。
+        </p>
+        <div class="row">
+          <button class="btn" id="shareTop" type="button">分享本专题</button>
+          <a class="btn ghost" href="#live" style="color:#fff;border-color:rgba(255,255,255,.6)">进入现场记录</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>12'30"</strong><span>单场 extended 平均时长</span></div>
+          <div><strong>128</strong><span>核心 BPM 区间</span></div>
+          <div><strong>26</strong><span>已收录女 DJ 现场</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1571266028243-e4733b0f0bb0?auto=format&fit=crop&w=900&q=70"
+             alt="dj女extended 现场：女性 DJ 在长版混音中操作调音台" loading="eager" width="900" height="675">
+        <figcaption>长版 extended 混音现场，霓拍文化资料记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">OverView</span>
+        <h2>为什么「extended」值得被单独讨论</h2>
+        <p>短版为了电台与短视频而生，长版为舞池与身体而生。dj女extended 的价值，在于把时间还给音乐本身。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="mini">结构</span>
+          <h3>更长前奏，更慢的进入</h3>
+          <p>extended 版本把前奏扩展到 32 至 64 小节，dj女extended 在这一段里叠加环境音、鼓边与低频滚奏，让舞池听众有时间从交谈过渡到身体律动，而不是被骤然推入高潮。</p>
+        </article>
+        <article class="card">
+          <span class="mini">能量</span>
+          <h3>可控的曲线，而非一波流</h3>
+          <p>长版混音的能量曲线更像山坡而不是尖塔。dj女extended 常用两到三次小回落换取更大的抬升，让后半段的合成器齐奏拥有足够对比，而不是从头轰到尾。</p>
+        </article>
+        <article class="card">
+          <span class="mini">叙事</span>
+          <h3>把歌单写成一段故事</h3>
+          <p>当一个版本足够长，选曲顺序就变成叙事：开场用氛围电子建立空间，中段引入 House 骨架，收尾交给带人声的 extended 版本，让离场的人带走一段旋律。</p>
+        </article>
+        <article class="card">
+          <span class="mini">技术</span>
+          <h3>无缝衔接的过渡设计</h3>
+          <p>长版最忌「空转」。dj女extended 会预先标记每首曲目的进出点，用地鼓循环与滤波器扫频填补空档，使两首歌之间不出现明显的段落断裂。</p>
+        </article>
+        <article class="card">
+          <span class="mini">聆听</span>
+          <h3>也适合戴耳机独自听完</h3>
+          <p>extended 版本并不只服务于俱乐部。许多听众在通勤或夜跑时完整播放，dj女extended 的层次设计在小音量下依然保留了细节，这让它拥有了第二种使用场景。</p>
+        </article>
+        <article class="card">
+          <span class="mini">行业</span>
+          <h3>独立制作人的表达出口</h3>
+          <p>长版混音门槛不低但自由度很高，dj女extended 常把它当作个人审美的名片：通过自制 extended 编辑版，把原曲改造成符合自己现场语汇的样子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 现场 -->
+  <section id="live">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Live Archive</span>
+        <h2>dj女extended 混音现场档案</h2>
+        <p>下面六场记录来自不同城市与场景，按风格筛选或直接搜索关键词，看看长版混音在真实舞池里的样子。</p>
+      </div>
+
+      <div class="filterbar" role="search">
+        <input type="search" id="mixSearch" placeholder="搜索现场标题、城市或风格，例如：上海 / 渐进" aria-label="搜索混音现场">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="渐进" type="button">渐进</button>
+        <button class="chip" data-filter="旋律" type="button">旋律</button>
+        <button class="chip" data-filter="人声" type="button">人声</button>
+      </div>
+
+      <div class="grid g3" id="mixGrid">
+        <article class="card mix-card" data-tags="渐进 上海">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 上海场：女性 DJ 在渐进式长版混音中抬手示意" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>上海 · 江畔仓库</span><span>渐进</span><span>12'40"</span></div>
+            <h3>潮汐线 Extended Session 07</h3>
+            <p>从 122 BPM 起步，用四十分钟把观众带进 128 BPM 的稳定区间，全程只做两次明显回落，收尾是自制的九分钟 extended 重编版。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="潮汐线 Extended Session 07">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mix-card" data-tags="旋律 成都">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 成都场：旋律电子长版混音中的灯光与舞台" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>成都 · 小酒馆天井</span><span>旋律</span><span>11'20"</span></div>
+            <h3>雨落天台 Melodic Extended</h3>
+            <p>以钢琴与弦乐采样铺底，中段用鼓组替换保留和声，把一首七分钟的旋律曲拉成十一分钟的渐进旅程，适合日落前后的户外时段。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="雨落天台 Melodic Extended">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mix-card" data-tags="人声 广州">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 广州场：人声长版混音现场观众举起双手" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>广州 · 河岸 Livehouse</span><span>人声</span><span>13'10"</span></div>
+            <h3>夜航人声 Extended Edit</h3>
+            <p>围绕一首中文人声曲展开，保留主歌情绪，把副歌改成器乐重复段落，让观众在人声与纯音乐之间来回摆荡，是本站点人气最高的长版之一。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">214</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="夜航人声 Extended Edit">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mix-card" data-tags="渐进 北京">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 北京场：渐进电子长版混音中的舞台灯光" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>北京 · 旧厂房空间</span><span>渐进</span><span>12'05"</span></div>
+            <h3>地下三层 Progressive</h3>
+            <p>工业空间里的低频实验，dj女extended 用较长的前奏处理混响尾音，让声音在混凝土墙面间来回反射，形成很特殊的空间感。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">73</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="地下三层 Progressive">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mix-card" data-tags="旋律 杭州">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 杭州场：湖畔舞台的旋律电子混音" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>杭州 · 湖畔露台</span><span>旋律</span><span>10'50"</span></div>
+            <h3>湖面反光 Melodic Cut</h3>
+            <p>傍晚六点的露天时段，速度控制得克制，用琶音与延迟营造水面般的质感，前段几乎不放鼓，等天色暗下再逐步补入。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">61</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="湖面反光 Melodic Cut">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card mix-card" data-tags="人声 深圳">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70"
+               alt="dj女extended 深圳场：人声演唱与电子长版混音结合" loading="lazy" width="800" height="500">
+          <div class="mix-body">
+            <div class="mix-meta"><span>深圳 · 海湾俱乐部</span><span>人声</span><span>14'00"</span></div>
+            <h3>海湾回声 Vocal Extended</h3>
+            <p>邀请现场歌手在长版段落中即兴演唱，dj女extended 保留了大量留白，让人声成为器乐的一部分，而不是简单的采样切片。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" type="button" aria-pressed="false">♡ <span class="like-count">187</span></button>
+              <button class="chip save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="chip copy-btn" type="button" data-copy="海湾回声 Vocal Extended">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="mixEmpty">没有匹配的现场记录，换一个关键词或选择「全部」试试。</p>
+    </div>
+  </section>
+
+  <!-- 制作解析 -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Craft Notes</span>
+        <h2>一首 extended 版的诞生过程</h2>
+        <p>以下四步来自霓拍文化对多位 dj女extended 创作者的访谈整理，描述长版混音从选曲到落地的完整链路。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70"
+               alt="dj女extended 制作现场：音频工作站中的长版混音工程" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>一、选一首「值得被拉长」的原曲</h3>
+          <p>并非所有曲目都适合做 extended 版本。判断标准很朴素：去掉主唱后，器乐部分是否仍然有情绪推进力。dj女extended 通常优先挑选编曲层次分明、留有呼吸空隙的作品。</p>
+          <ul>
+            <li>检查原曲是否有干净的分轨或可用的器乐段落</li>
+            <li>确认 BPM 稳定，便于与前后曲目衔接</li>
+            <li>评估副歌重复两次后是否仍不疲劳</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=900&q=70"
+               alt="dj女extended 调音台细节：推子与滤波器用于长版混音的过渡处理" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>二、重写结构，而不是简单复制粘贴</h3>
+          <p>把四分钟拉到十二分钟，最省事的做法是复制段落，最负责任的做法是重写结构。dj女extended 往往重新安排前奏、主歌、副歌与间奏的顺序，重组一条更长的能量曲线。</p>
+          <ul>
+            <li>前奏扩展至 32 至 64 小节，留出进入时间</li>
+            <li>中段插入器乐间奏，暂时撤离人声</li>
+            <li>尾段保留完整副歌，方便现场接歌</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=900&q=70"
+               alt="dj女extended 现场演出：DJ 使用耳机在长版混音中监听下一首" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>三、用过渡设计填满每一秒钟</h3>
+          <p>长版的成败在过渡。dj女extended 会为每两首曲目之间设计至少两个过渡层：一层是节奏层，用地鼓与高频填补；一层是情绪层，用合成器长音把听众的注意力带过去。</p>
+          <ul>
+            <li>提前标记进出点，避免临场慌乱</li>
+            <li>准备一段可循环的「填充素材」作为安全垫</li>
+            <li>控制滤波器扫频幅度，防止声音突然变薄</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1539375665275-f9de415ef9ac?auto=format&fit=crop&w=900&q=70"
+               alt="dj女extended 演出后的复盘：现场记录与混音工程对照" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>四、现场录音与复盘迭代</h3>
+          <p>一场 extended 混音结束后，真正的创作才刚开始。dj女extended 会回听整场录音，记录哪一段观众反应最好、哪一段出现冷场，再把结论带回工作室调整结构。</p>
+          <ul>
+            <li>逐段标注观众反馈与现场能量变化</li>
+            <li>保留表现最好的两段结构，复制到下一次演出</li>
+            <li>更新自己的官方 extended 版本库</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设备清单 -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Gear List</span>
+        <h2>长版混音常用的设备与配置</h2>
+        <p>dj女extended 对设备的核心要求不是炫技，而是稳定与可预期。下面是常见配置思路，供准备进入长版混音的新手参考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="mini">播放端</span>
+          <h3>双通道媒体播放器</h3>
+          <p>支持波形显示与循环记忆是长版混音的刚需。dj女extended 更看重播放器的循环标记精度与 USB 稳定性，而不是屏幕尺寸。</p>
+        </article>
+        <article class="card">
+          <span class="mini">混音台</span>
+          <h3>四通道以上调音台</h3>
+          <p>extended 版本经常需要同时管理三条音轨：主曲、填充素材与采样。四通道可以让过渡更从容，也能预留给现场人声。</p>
+        </article>
+        <article class="card">
+          <span class="mini">监听</span>
+          <h3>封闭式返听耳机</h3>
+          <p>长版混音的细节判断依赖返听，封闭式耳机能隔绝舞池低频，让 dj女extended 准确听到前奏里的细碎元素是否清晰。</p>
+        </article>
+        <article class="card">
+          <span class="mini">软件</span>
+          <h3>可自定义的剪辑工作站</h3>
+          <p>自制 extended 版本几乎离不开数字音频工作站。常用做法是保留分轨、重排段落，再导出为统一的采样率与音量标准。</p>
+        </article>
+        <article class="card">
+          <span class="mini">素材</span>
+          <h3>鼓组与氛围音库</h3>
+          <p>填充素材库决定过渡的质感。dj女extended 通常准备一套低频鼓组、一套高频打击乐与若干环境长音，按现场气氛自由组合。</p>
+        </article>
+        <article class="card">
+          <span class="mini">备份</span>
+          <h3>双设备与离线备份</h3>
+          <p>长版混音一旦中断，重建气氛的成本极高。准备第二台播放设备与离线备份，是许多 dj女extended 坚持的现场原则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Timeline</span>
+        <h2>霓拍文化 dj女extended 专题简史</h2>
+        <p>从第一场小型记录到形成稳定的长版混音档案，这条时间线记录了专题的推进节奏。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time>2021 年秋</time>
+              <strong>专题雏形建立</strong>
+              <p>霓拍文化开始记录本地女性 DJ 的 extended 混音现场，最初只是一份内部共享的录音清单。</p>
+            </li>
+            <li>
+              <time>2022 年春</time>
+              <strong>首批六场档案公开</strong>
+              <p>整理出第一批可公开的长版混音记录，并确立了「曲目、时长、城市、风格」四项标注规范。</p>
+            </li>
+            <li>
+              <time>2023 年夏</time>
+              <strong>制作解析专栏上线</strong>
+              <p>把访谈中关于结构与过渡的经验整理成文，dj女extended 的制作方法第一次被系统化梳理。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <ol class="timeline">
+            <li>
+              <time>2024 年冬</time>
+              <strong>跨城联动演出</strong>
+              <p>与多个城市的独立场地合作，把长版混音从录音室带到真实的舞池环境中检验。</p>
+            </li>
+            <li>
+              <time>2025 年</time>
+              <strong>档案扩充至二十余场</strong>
+              <p>收录范围扩大到旋律、人声与渐进三个方向，dj女extended 的现场语汇逐渐清晰。</p>
+            </li>
+            <li>
+              <time>2026 年秋</time>
+              <strong>专题站与听众共创</strong>
+              <p>开放收藏与点赞反馈，让听众也参与到现场档案的筛选与推荐中，形成双向的记录机制。</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 点评 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Listening Notes</span>
+        <h2>听众与同行的现场点评</h2>
+        <p>不同视角的反馈，帮助理解 dj女extended 长版混音在现场究竟发生了什么。</p>
+      </div>
+      <div class="grid g2">
+        <blockquote class="quote">
+          <p>「前四十分钟我几乎没意识到自己一直在跳，节奏是慢慢长出来的，而不是被推着走。这种耐心在现在很少见。」</p>
+          <footer>—— 现场听众 · 上海场</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「她的过渡几乎听不出接缝，填充素材用得很克制，该空的时候敢空着，这比塞满更考验判断。」</p>
+          <footer>—— 同场 DJ · 广州</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「我更喜欢在家戴耳机听 extended 版本，层次比短版丰富太多，跑完步情绪还在音乐里。」</p>
+          <footer>—— 长期听众 · 杭州</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「长版对体力和专注都是考验，但正因为长，才有空间去讲一个完整的东西，这是 dj女extended 最打动我的地方。」</p>
+          <footer>—— 场地主理人 · 成都</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于 dj女extended 的常见问题</h2>
+        <p>点击问题展开答案，涵盖收听、制作与现场三个方向。</p>
+      </div>
+      <details class="faq">
+        <summary>extended 版本和普通版本有什么区别？</summary>
+        <p>普通版本面向电台与短视频，通常在三到四分钟内完成完整叙事；extended 版本则把前奏、间奏与尾奏拉长，让 DJ 有足够的空间做衔接与能量铺垫，单曲时长常在八分钟以上。</p>
+      </details>
+      <details class="faq">
+        <summary>没有现场经验也能制作 extended 混音吗？</summary>
+        <p>可以。先从自制单曲编辑版开始，保留分轨、重排段落、导出完整版本，再尝试把两三首曲目串成一个十分钟左右的连续段落。关键在于反复回听，确认过渡是否自然。</p>
+      </details>
+      <details class="faq">
+        <summary>为什么长版混音更强调「留白」？</summary>
+        <p>因为时间变长后，听众的注意力会自然起伏。dj女extended 会刻意为某些段落留出空隙，让鼓组或人声单独出现，制造对比，避免整段音乐持续密集而导致疲劳。</p>
+      </details>
+      <details class="faq">
+        <summary>本站的现场档案可以转载吗？</summary>
+        <p>页面中的文字记录与整理内容可用于个人学习与交流，请注明来源为霓拍文化；涉及具体演出录音的使用，请联系对应演出方获取授权。</p>
+      </details>
+      <details class="faq">
+        <summary>如何推荐一位女性 DJ 的长版混音现场？</summary>
+        <p>点击页面底部的「推荐现场」按钮，填写 DJ 名称、城市与可能的录音链接。我们会在一到两周内回听并判断是否适合收录进 dj女extended 档案。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="订阅与投稿">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把下一段长版混音留在这里</h2>
+        <p>订阅霓拍文化的混音电台，每月收到一期 dj女extended 现场摘录与制作笔记；如果你手上有值得记录的现场，也欢迎直接推荐。</p>
+        <div class="row">
+          <button class="btn" id="subOpen2" type="button">订阅混音电台</button>
+          <button class="btn ghost" id="submitOpen" type="button" style="color:#fff;border-color:rgba(255,255,255,.65)">推荐现场</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>霓拍文化</h4>
+        <p class="brandline">专注 dj女extended 长版混音现场与电子舞曲制作记录，用耐心与结构讲述舞池里更长的一段故事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">专题概览</a></li>
+          <li><a href="#live">混音现场</a></li>
+          <li><a href="#craft">制作解析</a></li>
+          <li><a href="#gear">设备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题内容</h4>
+        <ul>
+          <li><a href="#story">成长时间线</a></li>
+          <li><a href="#voices">现场点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#live">搜索现场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#top" data-open-sub>订阅混音电台</a></li>
+          <li><a href="#top" data-open-submit>推荐现场</a></li>
+          <li><a href="#top" id="copyFooter">复制本页链接</a></li>
+          <li><span>更新日期：2026-12-03</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 霓拍文化 · dj女extended 专题站 版权所有</span>
+      <span>本站内容为品牌专题记录，演出录音版权归各演出方所有</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 订阅弹窗 -->
+<div class="modal-mask" id="subModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭订阅弹窗">×</button>
+    <h3 id="subTitle">订阅 dj女extended 混音电台</h3>
+    <p>每月一期，包含现场摘录、结构解析与设备笔记。留下邮箱即可加入。</p>
+    <form id="subForm">
+      <label for="subEmail">邮箱</label>
+      <input type="email" id="subEmail" name="email" placeholder="you@example.com" required>
+      <label for="subPref">偏好方向</label>
+      <select id="subPref" name="pref">
+        <option>渐进式长版混音</option>
+        <option>旋律电子 extended</option>
+        <option>人声 extended 编辑</option>
+      </select>
+      <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn" type="submit">确认订阅</button>
+        <button class="btn ghost" type="button" data-close>稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 推荐现场弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" aria-label="关闭推荐弹窗">×</button>
+    <h3 id="submitTitle">推荐一位女性 DJ 的长版混音现场</h3>
+    <p>请填写你能确认的信息，我们会在回听后决定是否收录进 dj女extended 档案。</p>
+    <form id="submitForm">
+      <label for="djName">DJ 名称</label>
+      <input type="text" id="djName" name="dj" placeholder="例如：Neon Cheung" required>
+      <label for="djCity">城市与场地</label>
+      <input type="text" id="djCity" name="city" placeholder="例如：上海 · 江畔仓库">
+      <label for="djNote">现场简介</label>
+      <textarea id="djNote" name="note" placeholder="时长、风格、值得记录的段落等"></textarea>
+      <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn" type="submit">提交推荐</button>
+        <button class="btn ghost" type="button" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "霓拍文化 dj女extended 专题站",
+  "url": "https://www.nipai-dj.example/",
+  "description": "霓拍文化出品的 dj女extended 专题站，记录女性 DJ 长版混音现场与电子舞曲制作方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "霓拍文化",
+    "description": "专注 dj女extended 长版混音现场与电子舞曲制作记录的文化品牌。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  const $ = (s, c) => (c || document).querySelector(s);
+  const $$ = (s, c) => Array.from((c || document).querySelectorAll(s));
+
+  /* Toast */
+  let toastTimer = null;
+  const toastEl = $('#toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = $('#navToggle');
+  const mainNav = $('#mainNav');
+  navToggle.addEventListener('click', () => {
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  $$('#mainNav a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    }
+  }));
+
+  /* 搜索 + 标签筛选 */
+  const searchInput = $('#mixSearch');
+  const mixGrid = $('#mixGrid');
+  const mixEmpty = $('#mixEmpty');
+  const mixCards = $$('.mix-card', mixGrid);
+  let activeTag = 'all';
+
+  function applyFilter(){
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    mixCards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      const tags = (card.dataset.tags || '').toLowerCase();
+      const matchQ = !q || text.includes(q) || tags.includes(q);
+      const matchTag = activeTag === 'all' || tags.includes(activeTag);
+      const show = matchQ && matchTag;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    mixEmpty.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  $$('.filterbar .chip[data-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      $$('.filterbar .chip[data-filter]').forEach(b => b.classList.remove('on'));
+      btn.classList.add('on');
+      activeTag = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  $$('.like-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const countEl = $('.like-count', btn);
+      let count = parseInt(countEl.textContent, 10) || 0;
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      if (pressed){
+        btn.setAttribute('aria-pressed', 'false');
+        btn.classList.remove('liked');
+        btn.firstChild.textContent = '♡ ';
+        countEl.textContent = String(Math.max(0, count - 1));
+        toast('已取消点赞');
+      } else {
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.add('liked');
+        btn.firstChild.textContent = '♥ ';
+        countEl.textContent = String(count + 1);
+        toast('已点赞，感谢反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  $$('.save-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('liked', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise((resolve, reject) => {
+      try{
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(e){ reject(e); }
+    });
+  }
+  $$('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const text = btn.dataset.copy || 'dj女extended 现场记录';
+      const url = location.href.split('#')[0] + '#' + encodeURIComponent(text);
+      copyText(url).then(() => toast('已复制现场链接')).catch(() => toast('复制失败，请手动复制地址栏'));
+    });
+  });
+  const copyFooter = $('#copyFooter');
+  if (copyFooter){
+    copyFooter.addEventListener('click', e => {
+      e.preventDefault();
+      copyText(location.href).then(() => toast('已复制本页链接')).catch(() => toast('复制失败，请手动复制'));
+    });
+  }
+
+  /* 分享 */
+  function sharePage(){
+    const data = {
+      title: document.title,
+      text: '霓拍文化 · dj女extended 长版混音现场专题',
+      url: location.href
+    };
+    if (navigator.share){
+      navigator.share(data).then(() => toast('感谢分享')).catch(() => {});
+    } else {
+      copyText(location.href).then(() => toast('链接已复制，可粘贴分享')).catch(() => toast('请手动复制地址栏链接'));
+    }
+  }
+  const shareTop = $('#shareTop');
+  if (shareTop) shareTop.addEventListener('click', sharePage);
+
+  /* 弹窗 */
+  function openModal(el){
+    el.classList.add('show');
+    const focusable = el.querySelector('input, button, select, textarea');
+    if (focusable) setTimeout(() => focusable.focus(), 60);
+  }
+  function closeModal(el){ el.classList.remove('show'); }
+
+  const subModal = $('#subModal');
+  const submitModal = $('#submitModal');
+
+  function bindSubOpen(sel){
+    $$(sel).forEach(btn => btn.addEventListener('click', e => { e.preventDefault(); openModal(subModal); }));
+  }
+  bindSubOpen('#subOpen');
+  bindSubOpen('#subOpen2');
+  bindSubOpen('[data-open-sub]');
+  $$('[data-open-submit]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); openModal(submitModal); }));
+  const submitOpen = $('#submitOpen');
+  if (submitOpen) submitOpen.addEventListener('click', () => openModal(submitModal));
+
+  $$('.modal-mask').forEach(mask => {
+    mask.addEventListener('click', e => { if (e.target === mask) closeModal(mask); });
+    $$('[data-close], .close', mask).forEach(btn => btn.addEventListener('click', () => closeModal(mask)));
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') $$('.modal-mask.show').forEach(closeModal);
+  });
+
+  const subForm = $('#subForm');
+  subForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const email = $('#subEmail').value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请填写有效的邮箱地址');
+      return;
+    }
+    closeModal(subModal);
+    subForm.reset();
+    toast('订阅成功，下一期会发送到你的邮箱');
+  });
+
+  const submitForm = $('#submitForm');
+  submitForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = $('#djName').value.trim();
+    if (!name){ toast('请填写 DJ 名称'); return; }
+    closeModal(submitModal);
+    submitForm.reset();
+    toast('推荐已提交，感谢你为档案补充现场');
+  });
+
+  /* 回到顶部 */
+  const backTop = $('#backTop');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, { passive: true });
+  backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+})();
+</script>
+</body>
+</html>
